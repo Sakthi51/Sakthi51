@@ -1,6 +1,6 @@
-# Hi, I'm Sakthivel 👋
+# Hi, I'm Sakthi 👋
 
-**Software Developer** at Amazon | Chennai, India
+**Software Developer** at Amazon | Hyderabad, India
 
 ---
 
